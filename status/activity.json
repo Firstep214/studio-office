@@ -1,18 +1,6 @@
 {
  "entries": [
   {
-   "ts": "2026-11-05T15:45:56+08:00",
-   "agent": "judge",
-   "state": "idle",
-   "task": "No active task"
-  },
-  {
-   "ts": "2026-11-05T15:45:56+08:00",
-   "agent": "grok",
-   "state": "idle",
-   "task": "Learning session 2026-11-05 done (Judge EXP-018 v0.1 re-run: PASS w/ minor fix)"
-  },
-  {
    "ts": "2026-11-06T15:44:43+08:00",
    "agent": "grok",
    "state": "working",
@@ -47,6 +35,18 @@
    "agent": "pulse",
    "state": "idle",
    "task": "EXP-014 checker v0.2 offline self-test done (PENDING recount)"
+  },
+  {
+   "ts": "2026-12-14T15:49:38+08:00",
+   "agent": "reed",
+   "state": "learning",
+   "task": "EXP-015 claim ledger self-audit"
+  },
+  {
+   "ts": "2026-12-14T15:50:46+08:00",
+   "agent": "reed",
+   "state": "idle",
+   "task": "EXP-015 ledger audit done (L-0032)"
   }
  ]
 }
