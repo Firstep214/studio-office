@@ -1,12 +1,6 @@
 {
  "entries": [
   {
-   "ts": "2026-11-06T15:44:43+08:00",
-   "agent": "press",
-   "state": "learning",
-   "task": "Idle focus: write EXP-013 publish preflight v0.2 per self-probe (offline, 20 min cap)"
-  },
-  {
    "ts": "2026-11-06T15:48:55+08:00",
    "agent": "press",
    "state": "idle",
@@ -47,6 +41,12 @@
    "agent": "ivy",
    "state": "learning",
    "task": "Idle-learning session: post-job lessons + leads (offline, max 20 min)"
+  },
+  {
+   "ts": "2026-12-15T15:50:52+08:00",
+   "agent": "ivy",
+   "state": "idle",
+   "task": "EXP-016 v0.1 self-tested; awaiting Reviewer recount"
   }
  ]
 }

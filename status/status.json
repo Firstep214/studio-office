@@ -23,9 +23,9 @@
  "ivy": {
   "name": "Ivy",
   "project": "",
-  "state": "learning",
-  "task": "Idle-learning session: post-job lessons + leads (offline, max 20 min)",
-  "updated": "2026-12-15T15:49:19+08:00"
+  "state": "idle",
+  "task": "EXP-016 v0.1 self-tested; awaiting Reviewer recount",
+  "updated": "2026-12-15T15:50:52+08:00"
  },
  "nova": {
   "name": "Nova",
