@@ -2,12 +2,6 @@
  "entries": [
   {
    "ts": "2026-11-06T15:48:55+08:00",
-   "agent": "press",
-   "state": "idle",
-   "task": "No active task"
-  },
-  {
-   "ts": "2026-11-06T15:48:55+08:00",
    "agent": "grok",
    "state": "idle",
    "task": "Learning session 2026-11-06 done (Press EXP-013 v0.2: self-run pass, needs blind re-run)"
@@ -47,6 +41,12 @@
    "agent": "ivy",
    "state": "idle",
    "task": "EXP-016 v0.1 self-tested; awaiting Reviewer recount"
+  },
+  {
+   "ts": "2026-12-16T15:49:58+08:00",
+   "agent": "reel",
+   "state": "learning",
+   "task": "EXP-017 checker v0.2"
   }
  ]
 }

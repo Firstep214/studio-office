@@ -72,9 +72,9 @@
  "reel": {
   "name": "Reel",
   "project": "",
-  "state": "idle",
-  "task": "No active task",
-  "updated": "2026-11-02T15:46:09+08:00"
+  "state": "learning",
+  "task": "EXP-017 checker v0.2",
+  "updated": "2026-12-16T15:49:58+08:00"
  },
  "vox": {
   "name": "Vox",
