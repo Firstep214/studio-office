@@ -79,9 +79,9 @@
  "vox": {
   "name": "Vox",
   "project": "",
-  "state": "learning",
-  "task": "EXP-018 v0.2 audio handoff checker",
-  "updated": "2026-12-17T15:46:18+08:00"
+  "state": "idle",
+  "task": "EXP-018 v0.2 self-run complete (pending independent recount)",
+  "updated": "2026-12-17T15:50:55+08:00"
  },
  "cut": {
   "name": "Cut",

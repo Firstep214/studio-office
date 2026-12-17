@@ -1,12 +1,6 @@
 {
  "entries": [
   {
-   "ts": "2026-12-14T15:49:38+08:00",
-   "agent": "reed",
-   "state": "learning",
-   "task": "EXP-015 claim ledger self-audit"
-  },
-  {
    "ts": "2026-12-14T15:50:46+08:00",
    "agent": "reed",
    "state": "idle",
@@ -47,6 +41,12 @@
    "agent": "vox",
    "state": "learning",
    "task": "EXP-018 v0.2 audio handoff checker"
+  },
+  {
+   "ts": "2026-12-17T15:50:55+08:00",
+   "agent": "vox",
+   "state": "idle",
+   "task": "EXP-018 v0.2 self-run complete (pending independent recount)"
   }
  ]
 }
