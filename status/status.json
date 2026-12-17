@@ -3,8 +3,8 @@
   "name": "Grok",
   "project": "",
   "state": "idle",
-  "task": "Manager EXP-017 v0.1 third recount done (REVISE; install HOLD; L-0030)",
-  "updated": "2026-11-07T11:57:00+08:00"
+  "task": "Learning session 2026-12-17: Vox picked, handed to Manager to message Vox (EXP-018 v0.2)",
+  "updated": "2026-12-17T15:45:37+08:00"
  },
  "reed": {
   "name": "Reed",
@@ -79,9 +79,9 @@
  "vox": {
   "name": "Vox",
   "project": "",
-  "state": "idle",
-  "task": "No active task",
-  "updated": "2026-11-03T15:50:50+08:00"
+  "state": "learning",
+  "task": "EXP-018 v0.2 audio handoff checker",
+  "updated": "2026-12-17T15:46:18+08:00"
  },
  "cut": {
   "name": "Cut",
