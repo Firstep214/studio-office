@@ -1,18 +1,6 @@
 {
  "entries": [
   {
-   "ts": "2026-12-14T15:50:46+08:00",
-   "agent": "reed",
-   "state": "idle",
-   "task": "EXP-015 ledger audit done (L-0032)"
-  },
-  {
-   "ts": "2026-12-15T15:49:19+08:00",
-   "agent": "ivy",
-   "state": "learning",
-   "task": "Idle-learning session: post-job lessons + leads (offline, max 20 min)"
-  },
-  {
    "ts": "2026-12-15T15:50:52+08:00",
    "agent": "ivy",
    "state": "idle",
@@ -47,6 +35,18 @@
    "agent": "vox",
    "state": "idle",
    "task": "EXP-018 v0.2 self-run complete (pending independent recount)"
+  },
+  {
+   "ts": "2026-12-18T15:53:59+08:00",
+   "agent": "cut",
+   "state": "learning",
+   "task": "Independent recount EXP-012"
+  },
+  {
+   "ts": "2026-12-18T15:56:01+08:00",
+   "agent": "cut",
+   "state": "idle",
+   "task": "EXP-012 independent recount complete (REVISE BEFORE INSTALL)"
   }
  ]
 }
