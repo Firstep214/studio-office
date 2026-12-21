@@ -93,9 +93,9 @@
  "judge": {
   "name": "Judge",
   "project": "",
-  "state": "learning",
-  "task": "EXP-014 v0.2 independent recount",
-  "updated": "2026-12-21T15:53:44+08:00"
+  "state": "idle",
+  "task": "EXP-014 v0.2 recount complete (REVISE)",
+  "updated": "2026-12-21T15:59:14+08:00"
  },
  "press": {
   "name": "Press",
