@@ -1,12 +1,6 @@
 {
  "entries": [
   {
-   "ts": "2026-12-17T15:46:18+08:00",
-   "agent": "vox",
-   "state": "learning",
-   "task": "EXP-018 v0.2 audio handoff checker"
-  },
-  {
    "ts": "2026-12-17T15:50:55+08:00",
    "agent": "vox",
    "state": "idle",
@@ -47,6 +41,12 @@
    "agent": "press",
    "state": "idle",
    "task": "EXP-013 v0.3 self-run done; awaiting Manager/Judge re-run"
+  },
+  {
+   "ts": "2026-12-23T15:49:52+08:00",
+   "agent": "pulse",
+   "state": "learning",
+   "task": "EXP-014 checker v0.3 offline test"
   }
  ]
 }
