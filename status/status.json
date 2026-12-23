@@ -107,8 +107,8 @@
  "pulse": {
   "name": "Pulse",
   "project": "",
-  "state": "learning",
-  "task": "EXP-014 checker v0.3 offline test",
-  "updated": "2026-12-23T15:49:52+08:00"
+  "state": "idle",
+  "task": "EXP-014 checker v0.3 self-run done (PENDING independent re-run)",
+  "updated": "2026-12-23T15:51:06+08:00"
  }
 }
