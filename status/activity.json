@@ -1,12 +1,6 @@
 {
  "entries": [
   {
-   "ts": "2026-12-18T15:53:59+08:00",
-   "agent": "cut",
-   "state": "learning",
-   "task": "Independent recount EXP-012"
-  },
-  {
    "ts": "2026-12-18T15:56:01+08:00",
    "agent": "cut",
    "state": "idle",
@@ -47,6 +41,12 @@
    "agent": "pulse",
    "state": "idle",
    "task": "EXP-014 checker v0.3 self-run done (PENDING independent re-run)"
+  },
+  {
+   "ts": "2026-12-24T15:45:49+08:00",
+   "agent": "reed",
+   "state": "learning",
+   "task": "EXP-015 v0.1 proposal + offline self-test"
   }
  ]
 }
